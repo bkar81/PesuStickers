@@ -1,5 +1,5 @@
 {
- "version": 1795880923,
+ "version": 1795890596,
  "stickers": [
   {
    "id": "001",
@@ -5894,7 +5894,7 @@
   },
   {
    "id": "425",
-   "caption": "புரியலை",
+   "caption": "புரியல",
    "category": "Maama Maami Vibes",
    "tags": [
     "puriyala",
@@ -5904,9 +5904,9 @@
    "pack": "pesu_maama_maami_vibes_2",
    "packName": "Pesu · Maama Maami Vibes 2",
    "file": "s425.webp",
-   "sha1": "b5a9a46ca45df32be88a136954acae2f410521ac",
-   "size": 51966,
-   "src": "320103abdd9319da869cb3996d61e3a3878faf78"
+   "sha1": "eb310c7c2cbbee076cde5a8ddf9630e4180e4ace",
+   "size": 50328,
+   "src": "e4710d2cea2d6aedadf39d20213b9df3f800b4d6"
   },
   {
    "id": "426",
