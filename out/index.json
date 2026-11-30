@@ -1,5 +1,5 @@
 {
- "version": 1795894796,
+ "version": 1796006583,
  "stickers": [
   {
    "id": "001",
@@ -6274,6 +6274,25 @@
    "sha1": "f65712c58a4a33d6398dfbe8772cb4f7606dcc53",
    "size": 40830,
    "src": "3ff397e2226a7b8b75442b4a8f052b242e627d58"
+  },
+  {
+   "id": "449",
+   "caption": "Uvvak",
+   "category": "Daily Life",
+   "tags": [
+    "uvvak",
+    "vomit",
+    "vandhi",
+    "puke",
+    "komattal",
+    "dizzy"
+   ],
+   "pack": "pesu_daily_life_2",
+   "packName": "Pesu · Daily Life 2",
+   "file": "s449.webp",
+   "sha1": "ab8ade8650a01fae9337ec054bb6036e50b16218",
+   "size": 41750,
+   "src": "e4f4764ae7281260e220e639a80a1e0147fe6a60"
   }
  ],
  "hidden": [
