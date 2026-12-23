@@ -9,7 +9,7 @@ Run by GitHub on every push (see .github/workflows/build.yml), or by hand:
   rest of the name, and the category is copied from the base number (or "Everyday").
   Fix the caption in stickers.json afterwards if it needs punctuation.
 - Every sticker is trimmed, fitted into 512x512 and saved as WebP under 100 KB, with the
-  WhatsApp sticker details (Pesu Keyboard / BK) inside.
+  WhatsApp sticker details (Pesu Keyboard / BYK) inside.
 - out/index.json lists every sticker with a checksum, so the app downloads only what changed.
 """
 import hashlib
@@ -66,7 +66,7 @@ def exif(category, pack_id=None, pack_name=None):
     data = json.dumps({
         "sticker-pack-id": f"dev.bkar81.pesu.{pack_id}" if pack_id else "dev.bkar81.pesu.stickers",
         "sticker-pack-name": pack_name or f"Pesu Keyboard · {category}",
-        "sticker-pack-publisher": "BK · Pesu Keyboard",
+        "sticker-pack-publisher": "BYK · Pesu Keyboard",
         "android-app-store-link": PLAY_LINK,
         "ios-app-store-link": "",
         "emojis": [EMOJI.get(category, "😊")],
@@ -236,6 +236,8 @@ def main():
             print("missing file, skipped:", s["file"])
             continue
         pack_id, pack_name = packs.get(s["id"], (None, None))
+        # "exif4" stays: the publisher change to BYK (Dec 2026) was made inside the existing files
+        # (only their EXIF), so they match the stickers built into the app byte for byte.
         src_hash = hashlib.sha1(open(src, "rb").read() + s["category"].encode() + b"exif4"
                                 + (pack_id or "").encode() + (pack_name or "").encode()
                                 + {"white": b"cutout2", "black": b"cutblack1", "painted": b"rebuild1"}.get(background_kind(src), b"")).hexdigest()
