@@ -4012,6 +4012,425 @@
     "what could it be",
     "wonder"
    ]
+  },
+  {
+   "id": "453",
+   "file": "453_merry_christmas.png",
+   "caption": "Merry Christmas!",
+   "category": "Wishes & Festivals",
+   "tags": [
+    "merry christmas",
+    "christmas",
+    "xmas",
+    "happy christmas",
+    "christmas vaazhthukkal",
+    "santa",
+    "christmas tree",
+    "festival"
+   ]
+  },
+  {
+   "id": "454",
+   "file": "454_ikr.png",
+   "caption": "IKR",
+   "category": "GenZ",
+   "tags": [
+    "ikr",
+    "i know right",
+    "agree",
+    "exactly",
+    "same"
+   ]
+  },
+  {
+   "id": "455",
+   "file": "455_ifkr.png",
+   "caption": "IFKR",
+   "category": "GenZ",
+   "tags": [
+    "ifkr",
+    "ikr",
+    "fikr",
+    "i know right",
+    "totally agree",
+    "exactly"
+   ]
+  },
+  {
+   "id": "456",
+   "file": "456_cap.png",
+   "caption": "Cap",
+   "category": "GenZ",
+   "tags": [
+    "cap",
+    "thats cap",
+    "lie",
+    "lying",
+    "fake",
+    "poi",
+    "not true"
+   ]
+  },
+  {
+   "id": "457",
+   "file": "457_fr.png",
+   "caption": "FR",
+   "category": "GenZ",
+   "tags": [
+    "fr",
+    "for real",
+    "frfr",
+    "fr fr",
+    "seriously",
+    "true",
+    "honestly"
+   ]
+  },
+  {
+   "id": "458",
+   "file": "458_idk.png",
+   "caption": "IDK",
+   "category": "GenZ",
+   "tags": [
+    "idk",
+    "i dont know",
+    "no idea",
+    "dunno",
+    "theriyala",
+    "theriyadhu"
+   ]
+  },
+  {
+   "id": "459",
+   "file": "459_tbh.png",
+   "caption": "TBH",
+   "category": "GenZ",
+   "tags": [
+    "tbh",
+    "to be honest",
+    "honestly",
+    "honest",
+    "truth",
+    "unmaiya"
+   ]
+  },
+  {
+   "id": "460",
+   "file": "460_lmao.png",
+   "caption": "LMAO",
+   "category": "GenZ",
+   "tags": [
+    "lmao",
+    "lol",
+    "rofl",
+    "laughing",
+    "funny",
+    "haha",
+    "sirippu"
+   ]
+  },
+  {
+   "id": "461",
+   "file": "461_goat.png",
+   "caption": "GOAT",
+   "category": "GenZ",
+   "tags": [
+    "goat",
+    "greatest of all time",
+    "the best",
+    "legend",
+    "champion",
+    "king",
+    "number one"
+   ]
+  },
+  {
+   "id": "462",
+   "file": "462_w.png",
+   "caption": "W",
+   "category": "GenZ",
+   "tags": [
+    "w",
+    "win",
+    "winner",
+    "big w",
+    "dub",
+    "victory",
+    "trophy",
+    "won"
+   ]
+  },
+  {
+   "id": "463",
+   "file": "463_l.png",
+   "caption": "L",
+   "category": "GenZ",
+   "tags": [
+    "l",
+    "loser",
+    "loss",
+    "big l",
+    "take the l",
+    "lost",
+    "fail"
+   ]
+  },
+  {
+   "id": "464",
+   "file": "464_lowkey.png",
+   "caption": "Lowkey",
+   "category": "GenZ",
+   "tags": [
+    "lowkey",
+    "low key",
+    "secretly",
+    "quietly",
+    "kind of",
+    "hoodie"
+   ]
+  },
+  {
+   "id": "465",
+   "file": "465_highkey.png",
+   "caption": "Highkey",
+   "category": "GenZ",
+   "tags": [
+    "highkey",
+    "high key",
+    "openly",
+    "really",
+    "loud",
+    "very much"
+   ]
+  },
+  {
+   "id": "466",
+   "file": "466_question.png",
+   "caption": "??",
+   "category": "GenZ",
+   "tags": [
+    "??",
+    "?",
+    "question",
+    "what",
+    "huh",
+    "what do you mean",
+    "enna",
+    "puriyala",
+    "confused"
+   ]
+  },
+  {
+   "id": "467",
+   "file": "467_its_giving.png",
+   "caption": "It's Giving...",
+   "category": "GenZ",
+   "tags": [
+    "its giving",
+    "it's giving",
+    "giving",
+    "vibe",
+    "vibes",
+    "style",
+    "mood"
+   ]
+  },
+  {
+   "id": "468",
+   "file": "468_ate_that.png",
+   "caption": "Ate That!",
+   "category": "GenZ",
+   "tags": [
+    "ate that",
+    "ate",
+    "ate and left no crumbs",
+    "nailed it",
+    "slayed",
+    "perfect",
+    "well done"
+   ]
+  },
+  {
+   "id": "469",
+   "file": "469_npc.png",
+   "caption": "NPC",
+   "category": "GenZ",
+   "tags": [
+    "npc",
+    "background character",
+    "robot",
+    "blank",
+    "boring"
+   ]
+  },
+  {
+   "id": "470",
+   "file": "470_vibe_check.png",
+   "caption": "Vibe Check",
+   "category": "GenZ",
+   "tags": [
+    "vibe check",
+    "vibe",
+    "mood check",
+    "mood",
+    "how are you feeling"
+   ]
+  },
+  {
+   "id": "471",
+   "file": "471_main_character.png",
+   "caption": "Main Character",
+   "category": "GenZ",
+   "tags": [
+    "main character",
+    "main character energy",
+    "hero",
+    "star",
+    "spotlight"
+   ]
+  },
+  {
+   "id": "472",
+   "file": "472_drip.png",
+   "caption": "Drip",
+   "category": "GenZ",
+   "tags": [
+    "drip",
+    "stylish",
+    "style",
+    "swag",
+    "fashion",
+    "outfit",
+    "cool"
+   ]
+  },
+  {
+   "id": "473",
+   "file": "473_iykyk.png",
+   "caption": "IYKYK",
+   "category": "GenZ",
+   "tags": [
+    "iykyk",
+    "if you know you know",
+    "inside joke",
+    "secret",
+    "you know"
+   ]
+  },
+  {
+   "id": "474",
+   "file": "474_let_him_cook.png",
+   "caption": "Let Him Cook",
+   "category": "GenZ",
+   "tags": [
+    "let him cook",
+    "let her cook",
+    "let them cook",
+    "wait and watch",
+    "trust him",
+    "cooking"
+   ]
+  },
+  {
+   "id": "475",
+   "file": "475_crash_out.png",
+   "caption": "Crash Out",
+   "category": "GenZ",
+   "tags": [
+    "crash out",
+    "crashing out",
+    "losing it",
+    "angry",
+    "meltdown",
+    "kovam"
+   ]
+  },
+  {
+   "id": "476",
+   "file": "476_touch_grass.png",
+   "caption": "Touch Grass",
+   "category": "GenZ",
+   "tags": [
+    "touch grass",
+    "go outside",
+    "get offline",
+    "put the phone down",
+    "veliya po"
+   ]
+  },
+  {
+   "id": "477",
+   "file": "477_brain_rot.png",
+   "caption": "Brain Rot",
+   "category": "GenZ",
+   "tags": [
+    "brain rot",
+    "brainrot",
+    "too much scrolling",
+    "reels",
+    "phone addict",
+    "zombie"
+   ]
+  },
+  {
+   "id": "478",
+   "file": "478_stfu.png",
+   "caption": "STFU",
+   "category": "GenZ",
+   "tags": [
+    "stfu",
+    "shut up",
+    "be quiet",
+    "quiet",
+    "silence",
+    "vaaya moodu"
+   ]
+  },
+  {
+   "id": "479",
+   "file": "479_babe.png",
+   "caption": "Babe!",
+   "category": "Love & Family",
+   "tags": [
+    "babe",
+    "baby",
+    "bae",
+    "love",
+    "darling",
+    "romantic",
+    "rose"
+   ]
+  },
+  {
+   "id": "480",
+   "file": "480_chellam.png",
+   "caption": "Chellam!",
+   "category": "Love & Family",
+   "tags": [
+    "chellam",
+    "chellame",
+    "sellam",
+    "darling",
+    "dear",
+    "love",
+    "romantic"
+   ]
+  },
+  {
+   "id": "481",
+   "file": "481_kuttu.png",
+   "caption": "Kuttu!",
+   "category": "Love & Family",
+   "tags": [
+    "kuttu",
+    "kutty",
+    "kutti",
+    "babe",
+    "darling",
+    "dear",
+    "love",
+    "teddy"
+   ]
   }
  ],
  "hidden": [
