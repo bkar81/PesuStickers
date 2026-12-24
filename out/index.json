@@ -1,5 +1,5 @@
 {
- "version": 1798094525,
+ "version": 1798095449,
  "stickers": [
   {
    "id": "001",
@@ -6625,7 +6625,7 @@
   },
   {
    "id": "467",
-   "caption": "It's Giving...",
+   "caption": "It's Giving",
    "category": "GenZ",
    "tags": [
     "its giving",
@@ -6639,9 +6639,9 @@
    "pack": "pesu_genz_2",
    "packName": "Pesu · GenZ 2",
    "file": "s467.webp",
-   "sha1": "8c8d6b47f02464138c46565f3fbf8a068ecf6603",
-   "size": 47422,
-   "src": "607c61eec0eb9f6dd42ca29a8173a80afe5d42bb"
+   "sha1": "331f9518b328a91b395a9fd0ec5c12520617b37a",
+   "size": 39636,
+   "src": "7fbc1dc6df532b496d355bdd2a7a1a1dbe3ff77d"
   },
   {
    "id": "468",
