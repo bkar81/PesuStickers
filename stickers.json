@@ -4386,16 +4386,20 @@
   },
   {
    "id": "478",
-   "file": "478_stfu.png",
-   "caption": "STFU",
+   "file": "478_shut_up.png",
+   "caption": "Shut Up!",
    "category": "GenZ",
    "tags": [
-    "stfu",
     "shut up",
+    "shutup",
     "be quiet",
     "quiet",
     "silence",
-    "vaaya moodu"
+    "stop talking",
+    "zip it",
+    "vaaya moodu",
+    "vaaya moodu da",
+    "pesadha"
    ]
   },
   {
@@ -4494,8 +4498,7 @@
   "c046",
   "c047",
   "c049",
-  "331b",
-  "478"
+  "331b"
  ],
  "requests": {
   "enabled": false,
