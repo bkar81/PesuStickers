@@ -1,5 +1,5 @@
 {
- "version": 1798287995,
+ "version": 1798483727,
  "stickers": [
   {
    "id": "001",
@@ -6854,12 +6854,10 @@
     "silence",
     "vaaya moodu"
    ],
-   "pack": "pesu_genz_2",
-   "packName": "Pesu · GenZ 2",
    "file": "s478.webp",
-   "sha1": "ae4feb93690e2df93927a6d2f5e7597a284b64b9",
-   "size": 37574,
-   "src": "d660738ee0120b9595a7872837df9844a95caab5"
+   "sha1": "f1c1f14b1e6e1eb29a01cfbf893a7867288bf970",
+   "size": 37578,
+   "src": "6b12b058c76ec8f7d3b649dfe46d6364aafc696e"
   },
   {
    "id": "479",
@@ -6982,7 +6980,8 @@
   "c046",
   "c047",
   "c049",
-  "331b"
+  "331b",
+  "478"
  ],
  "requests": {
   "enabled": false,
